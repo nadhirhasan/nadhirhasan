@@ -106,9 +106,6 @@ I'm a self-taught Machine Learning and Computer Vision engineer who enjoys takin
 <div align="center">
 
 ### 📫 Let's build something
-
-Open to remote work and relocation — feel free to reach out.
-
 [![Gmail](https://img.shields.io/badge/-nadhirupwork@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:nadhirupwork@gmail.com)
 
 </div>
