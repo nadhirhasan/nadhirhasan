@@ -134,16 +134,7 @@ class NadhirHasan:
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=nadhirhasan&show_icons=true&theme=react&bg_color=0B0F2B&title_color=2E9EF7&icon_color=2E9EF7&text_color=ffffff&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nadhirhasan&layout=compact&theme=react&bg_color=0B0F2B&title_color=2E9EF7&text_color=ffffff&hide_border=true" />
-
-<br>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=nadhirhasan&theme=react&background=0B0F2B&ring=2E9EF7&fire=2E9EF7&currStreakLabel=2E9EF7&hide_border=true" />
-
-<br><br>
-
-<img src="https://github-profile-trophy.vercel.app/?username=nadhirhasan&theme=algolia&no-frame=true&no-bg=true&margin-w=4&column=7" />
+<img height="185" src="https://streak-stats.demolab.com/?user=nadhirhasan&theme=react&background=0B0F2B&ring=2E9EF7&fire=2E9EF7&currStreakLabel=2E9EF7&hide_border=true" />
 
 </div>
 
@@ -154,8 +145,6 @@ class NadhirHasan:
 ## `06` &nbsp;⟢&nbsp; ESTABLISH.CONNECTION
 
 <div align="center">
-
-**🟢 STATUS: Open to remote work & relocation**
 
 Got a hard computer-vision problem? Let's build the system that solves it.
 
