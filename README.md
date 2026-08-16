@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=24&pause=1000&color=2E9EF7&center=true&vCenter=true&width=700&lines=%3E+Turning+real-world+problems+into+working+AI+systems.;%3E+YOLO+%7C+OpenCV+%7C+PyTorch+%7C+Reinforcement+Learning;%3E+From+first+prototype+to+production+deployment.;%3E+Kaggle+Silver+Medalist+%F0%9F%A5%88" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=24&pause=1000&color=2E9EF7&center=true&vCenter=true&width=760&lines=%3E+1st+Place+%E2%80%94+FREUID+Challenge+2026+%40+IJCAI-ECAI+%F0%9F%8F%86;%3E+Turning+real-world+problems+into+working+AI+systems.;%3E+YOLO+%7C+OpenCV+%7C+PyTorch+%7C+Reinforcement+Learning;%3E+From+first+prototype+to+production+deployment.;%3E+Kaggle+Silver+Medalist+%F0%9F%A5%88" alt="Typing SVG" />
 
 <br>
 
@@ -12,9 +12,31 @@
 [![Upwork](https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://upwork.com/freelancers/~01741144d496e224bf)
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/competitions/orbit-wars)
 [![Stack Overflow](https://img.shields.io/badge/Stack%20Overflow-FE7A16?style=for-the-badge&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/nadhir-hasan)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nadhirupwork@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nadhirhasan.ai@gmail.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=nadhirhasan&style=for-the-badge&color=2E9EF7&label=PROFILE+VIEWS)
+
+</div>
+
+<!-- ══════════════════════════════ HEADLINE WIN ══════════════════════════════ -->
+
+<div align="center">
+
+<br>
+
+### 🏆 &nbsp; 1ST PLACE &nbsp;·&nbsp; FREUID CHALLENGE 2026
+
+**1st Competition on Identity Documents Fraud Detection**
+Hosted at **IJCAI-ECAI 2026** — Bremen, Germany · August 2026
+Organized by the Microblink Fraud Lab, UniZG FER & Politecnico di Torino
+
+<sub>Detecting identity-document fraud across physical manipulations, GenAI-driven multimodal edits,<br>and print-and-capture forgeries — ranked on AuDET and APCER @ 1% BPCER on a private test set.</sub>
+
+[![Competition](https://img.shields.io/badge/FREUID_Challenge-1st_Place-FFD700?style=for-the-badge&labelColor=0B0F2B)](https://freuid2026.microblink.com)
+[![IJCAI-ECAI 2026](https://img.shields.io/badge/IJCAI--ECAI-2026-2E9EF7?style=for-the-badge&labelColor=0B0F2B)](https://2026.ijcai.org/competitions/)
+[![Solution](https://img.shields.io/badge/View_Solution-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nadhirhasan)
+
+<br>
 
 </div>
 
@@ -30,7 +52,8 @@ class NadhirHasan:
         self.role         = "Computer Vision & AI Engineer"
         self.origin       = "Self-taught, forged on real client work"
         self.focus        = ["Object Detection", "OCR", "Pose/Gesture",
-                             "Sports Analytics", "Reinforcement Learning"]
+                             "Document Forensics", "Sports Analytics",
+                             "Reinforcement Learning"]
         self.pipeline     = "prototype -> train -> deploy -> scale"
         self.cloud        = ["AWS", "Google Cloud", "Azure"]
         self.status       = "🟢 Open to remote work & relocation"
@@ -40,6 +63,8 @@ class NadhirHasan:
 ```
 
 > I take complex, real-world problems and turn them into systems people actually use — from first prototype through to cloud deployment. Most of my work has come through client projects on Upwork, spanning traffic analytics, face recognition, document/OCR extraction, sports analytics, agriculture, and conversational AI.
+>
+> In August 2026 I won 1st place in the FREUID Challenge at IJCAI-ECAI 2026 in Bremen, an international competition on identity-document fraud detection, and presented the winning approach live at the conference.
 
 <!-- ══════════════════════════════ ACHIEVEMENTS ══════════════════════════════ -->
 
@@ -51,6 +76,7 @@ class NadhirHasan:
 
 | 🏅 | Achievement |
 |:---:|:---|
+| 🏆 | **1st Place — FREUID Challenge 2026**, IJCAI-ECAI, Bremen. International competition on identity-document fraud detection, organized by the Microblink Fraud Lab. Presented the winning solution live at the conference. |
 | 🥈 | **Kaggle Silver Medal** — Top 100 of 5,000+ worldwide in the *Orbit Wars* Reinforcement Learning competition |
 | 🏆 | **1st Place** — Machine Learning Hackathon |
 | 💼 | Former **Top Rated / Top Rated Plus** on Upwork, strong client-satisfaction track record |
@@ -111,6 +137,7 @@ class NadhirHasan:
 
 | ⬢ | Project | What it does |
 |:---:|:---|:---|
+| 🏆 | **FREUID — ID Document Fraud Detection** | **1st place, IJCAI-ECAI 2026.** Cross-domain detector for physical, GenAI and print-capture document forgeries |
 | 🚗 | **Car Counting System** | Real-time vehicle flow tracking with YOLO + OpenCV for traffic analytics |
 | 🙋 | **Face Recognition Attendance** | Automated attendance marking using DeepFace / face_recognition |
 | 📝 | **Automated MCQ Grading** | Optical answer-sheet recognition and auto-scoring with Tesseract OCR |
@@ -148,7 +175,8 @@ class NadhirHasan:
 
 Got a hard computer-vision problem? Let's build the system that solves it.
 
-[![Email](https://img.shields.io/badge/nadhirupwork@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nadhirupwork@gmail.com)
+[![Email](https://img.shields.io/badge/nadhirhasan.ai@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nadhirhasan.ai@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nadhir-hasan-346b37256)
 [![Upwork](https://img.shields.io/badge/Hire_on_Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://upwork.com/freelancers/~01741144d496e224bf)
 
 </div>
